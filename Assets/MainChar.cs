@@ -1,18 +1,44 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class MainChar : MonoBehaviour
 {
+    // Fields
+    [Header("Refs")]
     [SerializeField] private Rigidbody2D rb;
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    [Header("Debug")]
+    [SerializeField] private Vector2 cursorPosition;
+
+    // non-serialized
+    InputSystem_Actions inputActions;
+
+    // Monobehavior
+    private void Awake()
     {
-        rb.AddForce(Vector2.left * 10);
+        inputActions = new InputSystem_Actions();
     }
 
-    // Update is called once per frame
-    void Update()
+    private void OnEnable()
     {
-        
+        inputActions.Player.Look.Enable();
+        inputActions.Player.Look.performed += UpdateCursorPosition;
+    }
+
+    private void OnDisable()
+    {
+        inputActions.Player.Look.performed -= UpdateCursorPosition;
+        inputActions.Player.Look.Disable();
+    }
+
+    private void FixedUpdate()
+    {
+        transform.up = cursorPosition - (Vector2)transform.position;
+    }
+
+    // my methods
+    private void UpdateCursorPosition(InputAction.CallbackContext context)
+    {
+        cursorPosition = Camera.main.ScreenToWorldPoint(context.ReadValue<Vector2>());
     }
 }

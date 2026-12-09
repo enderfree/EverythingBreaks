@@ -8,6 +8,9 @@ public class MainChar : MonoBehaviour
     [SerializeField] private Rigidbody2D rb;
     [SerializeField] private Animator maskAnimator;
 
+    [Header("Stats")]
+    public int damage;
+
     [Header("Debug")]
     [SerializeField] private Vector2 cursorPosition;
 
@@ -76,7 +79,7 @@ public class MainChar : MonoBehaviour
         maskAnimator.SetBool("Sliding", false);
 
         float chargePower = timeAttackHeld;
-
+        // caps so holding past the arrow being filled is useless
         if (chargePower > 1f)
         {
             chargePower = 1f;

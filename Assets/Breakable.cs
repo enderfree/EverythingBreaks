@@ -1,0 +1,47 @@
+using UnityEngine;
+
+public class Breakable : MonoBehaviour
+{
+    // Fields
+    [Header("Refs")]
+    [SerializeField] private Explodable explodable;
+    [SerializeField] private ExplosionForce explosionForce;
+
+    [Header("Stats")]
+    [SerializeField] private int hp;
+    [SerializeField] private int value;
+
+    // Monobehavior
+    private void OnCollisionEnter2D(Collision2D collision)
+    {
+        if (collision.gameObject.TryGetComponent<MainChar>(out MainChar mainChar))
+        {
+            HP -= mainChar.damage;
+        }
+    }
+
+    // my functions
+    private void Break()
+    {
+        explodable.explode();
+        explosionForce.doExplosion(transform.position);
+    }
+
+    // Getters and Setters
+    private int HP
+    {
+        get
+        {
+            return hp;
+        }
+        set
+        {
+            hp = value;
+
+            if (hp <= 0)
+            {
+                Break();
+            }
+        }
+    }
+}

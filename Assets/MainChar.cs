@@ -14,6 +14,9 @@ public class MainChar : MonoBehaviour
     // non-serialized
     InputSystem_Actions inputActions;
 
+    private bool attackHeld = false;
+    private float timeAttackHeld;
+
     // Monobehavior
     private void Awake()
     {
@@ -40,6 +43,14 @@ public class MainChar : MonoBehaviour
         inputActions.Player.Attack.Disable();
     }
 
+    private void Update()
+    {
+        if (attackHeld)
+        {
+            timeAttackHeld += Time.deltaTime;
+        }
+    }
+
     private void FixedUpdate()
     {
         transform.up = cursorPosition - (Vector2)transform.position;
@@ -53,11 +64,24 @@ public class MainChar : MonoBehaviour
 
     private void StartCharging(InputAction.CallbackContext context)
     {
+        timeAttackHeld = 0f;
+
+        attackHeld = true;
         maskAnimator.SetBool("Sliding", true);
     }
 
     private void ReleaseCharge(InputAction.CallbackContext context)
     {
+        attackHeld = false;
         maskAnimator.SetBool("Sliding", false);
+
+        float chargePower = timeAttackHeld;
+
+        if (chargePower > 1f)
+        {
+            chargePower = 1f;
+        }
+
+        rb.AddForce(transform.up * chargePower * 60f, ForceMode2D.Impulse);
     }
 }

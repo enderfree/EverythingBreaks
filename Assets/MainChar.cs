@@ -6,13 +6,20 @@ public class MainChar : MonoBehaviour
     // Fields
     [Header("Refs")]
     [SerializeField] private Rigidbody2D rb;
+
+    // Pachinko
+    [SerializeField] private GameObject arrow;
     [SerializeField] private Animator maskAnimator;
+
+    // regular 2d
+    [SerializeField] private GameObject i;
 
     [Header("Stats")]
     public int damage;
 
     [Header("Debug")]
     [SerializeField] private Vector2 cursorPosition;
+    [SerializeField] private bool pachinkoMode;
 
     // non-serialized
     InputSystem_Actions inputActions;
@@ -24,6 +31,15 @@ public class MainChar : MonoBehaviour
     private void Awake()
     {
         inputActions = new InputSystem_Actions();
+
+        if (pachinkoMode)
+        {
+            i.SetActive(false);
+        }
+        else
+        {
+            arrow.SetActive(false);
+        }
     }
 
     private void OnEnable()
@@ -57,6 +73,11 @@ public class MainChar : MonoBehaviour
     private void FixedUpdate()
     {
         transform.up = cursorPosition - (Vector2)transform.position;
+    }
+
+    private void LateUpdate()
+    {
+        i.transform.rotation = Quaternion.identity;
     }
 
     // my methods

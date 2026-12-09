@@ -45,20 +45,26 @@ public class MainChar : MonoBehaviour
     private void OnEnable()
     {
         inputActions.Player.Look.Enable();
-        inputActions.Player.Look.performed += UpdateCursorPosition;
-
         inputActions.Player.Attack.Enable();
-        inputActions.Player.Attack.performed += StartCharging;
-        inputActions.Player.Attack.canceled += ReleaseCharge;
+
+        if (pachinkoMode)
+        {
+            inputActions.Player.Look.performed += UpdateCursorPosition;
+            inputActions.Player.Attack.performed += StartCharging;
+            inputActions.Player.Attack.canceled += ReleaseCharge;
+        }
     }
 
     private void OnDisable()
     {
-        inputActions.Player.Look.performed -= UpdateCursorPosition;
-        inputActions.Player.Look.Disable();
+        if (pachinkoMode)
+        {
+            inputActions.Player.Look.performed -= UpdateCursorPosition;
+            inputActions.Player.Attack.performed -= StartCharging;
+            inputActions.Player.Attack.canceled -= ReleaseCharge;
+        }
 
-        inputActions.Player.Attack.performed -= StartCharging;
-        inputActions.Player.Attack.canceled -= ReleaseCharge;
+        inputActions.Player.Look.Disable();
         inputActions.Player.Attack.Disable();
     }
 
@@ -72,7 +78,10 @@ public class MainChar : MonoBehaviour
 
     private void FixedUpdate()
     {
-        transform.up = cursorPosition - (Vector2)transform.position;
+        if (pachinkoMode)
+        {
+            transform.up = cursorPosition - (Vector2)transform.position;
+        }
     }
 
     private void LateUpdate()

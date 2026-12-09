@@ -11,6 +11,9 @@ public class Breakable : MonoBehaviour
     [SerializeField] private int hp;
     [SerializeField] private int value;
 
+    public delegate void Broke(Breakable whatBroke);
+    public static event Broke OnBreak;
+
     // Monobehavior
     private void OnCollisionEnter2D(Collision2D collision)
     {
@@ -23,6 +26,7 @@ public class Breakable : MonoBehaviour
     // my functions
     private void Break()
     {
+        OnBreak(this);
         explodable.explode();
         explosionForce.doExplosion(transform.position);
     }
@@ -42,6 +46,14 @@ public class Breakable : MonoBehaviour
             {
                 Break();
             }
+        }
+    }
+
+    public int Value
+    {
+        get
+        {
+            return value;
         }
     }
 }

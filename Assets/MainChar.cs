@@ -53,6 +53,11 @@ public class MainChar : MonoBehaviour
             inputActions.Player.Attack.performed += StartCharging;
             inputActions.Player.Attack.canceled += ReleaseCharge;
         }
+        else
+        {
+            inputActions.Player.Move.Enable();
+            inputActions.Player.Move.performed += Move2D;
+        }
     }
 
     private void OnDisable()
@@ -62,6 +67,11 @@ public class MainChar : MonoBehaviour
             inputActions.Player.Look.performed -= UpdateCursorPosition;
             inputActions.Player.Attack.performed -= StartCharging;
             inputActions.Player.Attack.canceled -= ReleaseCharge;
+        }
+        else
+        {
+            inputActions.Player.Move.performed -= Move2D;
+            inputActions.Player.Move.Disable();
         }
 
         inputActions.Player.Look.Disable();
@@ -89,7 +99,7 @@ public class MainChar : MonoBehaviour
         i.transform.rotation = Quaternion.identity;
     }
 
-    // my methods
+    // pachinko
     private void UpdateCursorPosition(InputAction.CallbackContext context)
     {
         cursorPosition = Camera.main.ScreenToWorldPoint(context.ReadValue<Vector2>());
@@ -116,5 +126,14 @@ public class MainChar : MonoBehaviour
         }
 
         rb.AddForce(transform.up * chargePower * 60f, ForceMode2D.Impulse);
+    } 
+
+    // normal 2d
+    private void Move2D(InputAction.CallbackContext context)
+    {
+        Vector2 move = context.ReadValue<Vector2>();
+
+        rb.AddTorque(move.x / 10, ForceMode2D.Impulse);
+        rb.AddForce(transform.up * move.y, ForceMode2D.Impulse);
     }
 }

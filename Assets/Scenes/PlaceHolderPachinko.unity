@@ -2889,7 +2889,7 @@ MonoBehaviour:
   i: {fileID: 10772542}
   damage: 5
   cursorPosition: {x: 0, y: 0}
-  pachinkoMode: 1
+  pachinkoMode: 0
 --- !u!1 &899027546
 GameObject:
   m_ObjectHideFlags: 0

@@ -57,6 +57,12 @@ public class MainChar : MonoBehaviour
         {
             inputActions.Player.Move.Enable();
             inputActions.Player.Move.performed += Move2D;
+
+            inputActions.Player.Attack.Enable();
+            inputActions.Player.Attack.performed += Attack;
+
+            inputActions.Player.Attack2.Enable();
+            inputActions.Player.Attack2.performed += Attack2;
         }
     }
 
@@ -70,6 +76,12 @@ public class MainChar : MonoBehaviour
         }
         else
         {
+            inputActions.Player.Attack2.performed -= Attack2;
+            inputActions.Player.Attack2.Disable();
+
+            inputActions.Player.Attack.performed -= Attack;
+            inputActions.Player.Attack.Disable();
+
             inputActions.Player.Move.performed -= Move2D;
             inputActions.Player.Move.Disable();
         }
@@ -133,7 +145,17 @@ public class MainChar : MonoBehaviour
     {
         Vector2 move = context.ReadValue<Vector2>();
 
-        rb.AddTorque(move.x / 10, ForceMode2D.Impulse);
+        //rb.AddTorque(move.x / 10, ForceMode2D.Impulse);
         rb.AddForce(transform.up * move.y, ForceMode2D.Impulse);
+    }
+
+    private void Attack(InputAction.CallbackContext context)
+    {
+        rb.AddTorque(0.2f, ForceMode2D.Impulse);
+    }
+
+    private void Attack2(InputAction.CallbackContext context)
+    {
+        rb.AddTorque(-0.2f, ForceMode2D.Impulse);
     }
 }

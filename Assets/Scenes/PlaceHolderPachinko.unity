@@ -2888,8 +2888,9 @@ MonoBehaviour:
   maskAnimator: {fileID: 1193381228}
   i: {fileID: 10772542}
   damage: 5
+  debugMode: 1
   cursorPosition: {x: 0, y: 0}
-  pachinkoMode: 0
+  gamemodeDebug: 2
 --- !u!1 &899027546
 GameObject:
   m_ObjectHideFlags: 0

@@ -18,11 +18,14 @@ public class MainChar : MonoBehaviour
     public int damage;
 
     [Header("Debug")]
+    [SerializeField] private bool debugMode;
     [SerializeField] private Vector2 cursorPosition;
-    [SerializeField] private bool pachinkoMode;
+    [SerializeField] private Gamemodes gamemodeDebug;
 
     // non-serialized
     InputSystem_Actions inputActions;
+
+    public static Gamemodes gamemode;
 
     private bool attackHeld = false;
     private float timeAttackHeld;
@@ -32,7 +35,12 @@ public class MainChar : MonoBehaviour
     {
         inputActions = new InputSystem_Actions();
 
-        if (pachinkoMode)
+        if (debugMode)
+        {
+            gamemode = gamemodeDebug;
+        }
+
+        if (gamemode != Gamemodes.tankControl)
         {
             i.SetActive(false);
         }
@@ -47,7 +55,7 @@ public class MainChar : MonoBehaviour
         inputActions.Player.Look.Enable();
         inputActions.Player.Attack.Enable();
 
-        if (pachinkoMode)
+        if (gamemode != Gamemodes.tankControl)
         {
             inputActions.Player.Look.performed += UpdateCursorPosition;
             inputActions.Player.Attack.performed += StartCharging;
@@ -68,7 +76,7 @@ public class MainChar : MonoBehaviour
 
     private void OnDisable()
     {
-        if (pachinkoMode)
+        if (gamemode != Gamemodes.tankControl)
         {
             inputActions.Player.Look.performed -= UpdateCursorPosition;
             inputActions.Player.Attack.performed -= StartCharging;
@@ -100,7 +108,7 @@ public class MainChar : MonoBehaviour
 
     private void FixedUpdate()
     {
-        if (pachinkoMode)
+        if (gamemode != Gamemodes.tankControl)
         {
             transform.up = cursorPosition - (Vector2)transform.position;
         }

@@ -11,6 +11,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/PlaceHolderPachinko.unity
     guid: e19fe1bab83d8ca41a107fb29f287612
+  - enabled: 1
+    path: Assets/Scenes/Gameover.unity
+    guid: cb4341e0540c54b4fbfcf62ccf5296c0
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   m_UseUCBPForAssetBundles: 0

@@ -34,6 +34,7 @@ public class Breakable : MonoBehaviour
     // my functions
     private void Break()
     {
+        GameoverManager.score += value;
         OnBreak(this);
         explodable.explode();
         explosionForce.doExplosion(transform.position);

@@ -42,6 +42,7 @@ public class MainChar : MonoBehaviour
     private void Awake()
     {
         inputActions = new InputSystem_Actions();
+        GameoverManager.score = 0;
 
         if (debugMode)
         {

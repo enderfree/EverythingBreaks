@@ -2264,7 +2264,7 @@ MonoBehaviour:
   damage: 5
   cursorPosition: {x: 0, y: 0}
   linearVelocity: {x: 0, y: 0}
-  debugMode: 1
+  debugMode: 0
   gamemodeDebug: 2
 --- !u!1 &899027546
 GameObject:

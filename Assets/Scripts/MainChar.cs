@@ -1,4 +1,5 @@
 using System;
+using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -65,6 +66,8 @@ public class MainChar : MonoBehaviour
         {
             breakoutManager.AddNewRow();
         }
+
+        StartCoroutine(StartGameTimer());
     }
 
     private void OnEnable()
@@ -208,6 +211,14 @@ public class MainChar : MonoBehaviour
     private void Attack2(InputAction.CallbackContext context)
     {
         rb.AddTorque(-0.2f, ForceMode2D.Impulse);
+    }
+
+    // misc
+    private IEnumerator StartGameTimer()
+    {
+        yield return new WaitForSeconds(60f);
+
+        UnityEngine.SceneManagement.SceneManager.LoadScene("Gameover");
     }
 
     // Getters and Setters

@@ -1629,6 +1629,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c1234bce2c8ecec46b1c39def2112528, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
+  statsMessage: {fileID: 1430397255}
 --- !u!4 &1435399160
 Transform:
   m_ObjectHideFlags: 0

@@ -46,7 +46,7 @@ public class BreakoutManager : MonoBehaviour
         for (int i = 0; i <= Random.Range(0, row.transform.childCount); ++i)
         {
             int spotI = Random.Range(0, availableSpots.Count);
-            Instantiate(brickPrefabs[Random.Range(0, brickPrefabs.Count)], availableSpots[spotI]); // brick instance (in case we need a variable later)
+            Instantiate(brickPrefabs[Random.Range(0, brickPrefabs.Count)], availableSpots[spotI].transform.position, availableSpots[spotI].transform.rotation); // brick instance (in case we need a variable later)
             availableSpots.RemoveAt(spotI);
         }
     }

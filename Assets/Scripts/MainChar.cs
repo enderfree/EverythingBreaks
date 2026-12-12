@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -6,6 +7,7 @@ public class MainChar : MonoBehaviour
     // Fields
     [Header("Refs")]
     [SerializeField] private Rigidbody2D rb;
+    [SerializeField] private BreakoutManager breakoutManager;
 
     // Pachinko
     [SerializeField] private GameObject arrow;
@@ -17,18 +19,24 @@ public class MainChar : MonoBehaviour
     [Header("Stats")]
     public int damage;
 
-    [Header("Debug")]
-    [SerializeField] private bool debugMode;
+    [Header("Debug View")]
     [SerializeField] private Vector2 cursorPosition;
+    [SerializeField] private Vector2 linearVelocity;
+
+    [Header("Debug Options")]
+    [SerializeField] private bool debugMode;
     [SerializeField] private Gamemodes gamemodeDebug;
 
     // non-serialized
-    InputSystem_Actions inputActions;
-
     public static Gamemodes gamemode;
+
+    InputSystem_Actions inputActions;
 
     private bool attackHeld = false;
     private float timeAttackHeld;
+
+    private bool grounded = true;
+    private float linearVelocityTimer = 0f;
 
     // Monobehavior
     private void Awake()
@@ -47,6 +55,14 @@ public class MainChar : MonoBehaviour
         else
         {
             arrow.SetActive(false);
+        }
+    }
+
+    private void Start()
+    {
+        if (gamemode == Gamemodes.breakout)
+        {
+            breakoutManager.AddNewRow();
         }
     }
 
@@ -112,6 +128,21 @@ public class MainChar : MonoBehaviour
         {
             transform.up = cursorPosition - (Vector2)transform.position;
         }
+
+        linearVelocity = rb.linearVelocity;
+        if (linearVelocity.x < 1f && linearVelocity.y < 1f)
+        {
+            linearVelocityTimer += Time.fixedDeltaTime;
+
+            if (linearVelocityTimer > 5f)
+            {
+                Grounded = true;
+            }
+        }
+        else
+        {
+            linearVelocityTimer = 0f;
+        }
     }
 
     private void LateUpdate()
@@ -127,6 +158,11 @@ public class MainChar : MonoBehaviour
 
     private void StartCharging(InputAction.CallbackContext context)
     {
+        if (gamemode == Gamemodes.breakout && !Grounded)
+        {
+            return;
+        }
+
         timeAttackHeld = 0f;
 
         attackHeld = true;
@@ -135,8 +171,14 @@ public class MainChar : MonoBehaviour
 
     private void ReleaseCharge(InputAction.CallbackContext context)
     {
+        if (gamemode == Gamemodes.breakout && !Grounded && !attackHeld)
+        {
+            return;
+        }
+
         attackHeld = false;
         maskAnimator.SetBool("Sliding", false);
+        Grounded = false;
 
         float chargePower = timeAttackHeld;
         // caps so holding past the arrow being filled is useless
@@ -165,5 +207,27 @@ public class MainChar : MonoBehaviour
     private void Attack2(InputAction.CallbackContext context)
     {
         rb.AddTorque(-0.2f, ForceMode2D.Impulse);
+    }
+
+    // Getters and Setters
+    public bool Grounded
+    {
+        get
+        {
+            return grounded;
+        }
+        set
+        {
+            if (!grounded && value)
+            {
+                if (gamemode == Gamemodes.breakout)
+                {
+                    rb.linearVelocity = Vector2.zero;
+                    breakoutManager.AddNewRow();
+                }
+            }
+
+            grounded = value;
+        }
     }
 }

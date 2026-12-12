@@ -15,6 +15,14 @@ public class Breakable : MonoBehaviour
     public static event Broke OnBreak;
 
     // Monobehavior
+    private void Start()
+    {
+        if (explosionForce == null)
+        {
+            explosionForce = GameObject.FindAnyObjectByType<ExplosionForce>();
+        }
+    }
+
     private void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.gameObject.TryGetComponent<MainChar>(out MainChar mainChar))

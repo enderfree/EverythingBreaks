@@ -359,6 +359,8 @@ MonoBehaviour:
   arrow: {fileID: 3608813454129988380}
   maskAnimator: {fileID: 5770206998858024758}
   i: {fileID: 1421568698849806400}
+  rightArmAnimator: {fileID: 3366455353542108148}
+  leftArmAnimator: {fileID: 1502979767783328158}
   damage: 5
   cursorPosition: {x: 0, y: 0}
   linearVelocity: {x: 0, y: 0}

@@ -33,6 +33,8 @@ public class MainChar : MonoBehaviour
     [SerializeField] private bool debugMode;
     [SerializeField] private Gamemodes gamemodeDebug;
 
+    public static Vector3 spawnPosition;
+
     // non-serialized
     public static Gamemodes gamemode;
 
@@ -49,6 +51,7 @@ public class MainChar : MonoBehaviour
     {
         inputActions = new InputSystem_Actions();
         GameoverManager.score = 0;
+        transform.position = spawnPosition;
 
         if (debugMode)
         {

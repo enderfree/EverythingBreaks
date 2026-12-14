@@ -1,10 +1,10 @@
+using System.Collections.Generic;
 using UnityEngine;
 
-public class Breakable : MonoBehaviour
+public class Breakable : ExplodableAddon
 {
     // Fields
     [Header("Refs")]
-    [SerializeField] private Explodable explodable;
     [SerializeField] private ExplosionForce explosionForce;
 
     [Header("Stats")]
@@ -33,6 +33,15 @@ public class Breakable : MonoBehaviour
         if (collision.gameObject.TryGetComponent<MainChar>(out MainChar mainChar))
         {
             HP -= mainChar.damage;
+        }
+    }
+
+    // ExplodableAddon
+    public override void OnFragmentsGenerated(List<GameObject> fragments)
+    {
+        foreach (GameObject fragment in fragments)
+        {
+            fragment.GetComponent<Rigidbody2D>().gravityScale = 0f;
         }
     }
 

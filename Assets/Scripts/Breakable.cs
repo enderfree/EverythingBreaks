@@ -11,6 +11,10 @@ public class Breakable : ExplodableAddon
     [SerializeField] private int hp;
     [SerializeField] private int value;
 
+    private AudioSource speaker;
+    private AudioClip hitAudio;
+    private AudioClip breakAudio;
+
     public delegate void Broke(Breakable whatBroke);
     public static event Broke OnBreak;
 
@@ -32,6 +36,9 @@ public class Breakable : ExplodableAddon
     {
         if (collision.gameObject.TryGetComponent<MainChar>(out MainChar mainChar))
         {
+            speaker = mainChar.speaker;
+            hitAudio = mainChar.hitAudio;
+            breakAudio = mainChar.breakAudio;
             HP -= mainChar.damage;
         }
     }
@@ -51,6 +58,7 @@ public class Breakable : ExplodableAddon
         GameoverManager.score += value;
         OnBreak(this);
         explodable.explode();
+        speaker.PlayOneShot(breakAudio);
         explosionForce.doExplosion(transform.position);
     }
 
@@ -64,6 +72,7 @@ public class Breakable : ExplodableAddon
         set
         {
             hp = value;
+            speaker.PlayOneShot(hitAudio);
 
             if (hp <= 0)
             {

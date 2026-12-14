@@ -9,6 +9,9 @@ public class MainChar : MonoBehaviour
     [Header("Refs")]
     [SerializeField] private Rigidbody2D rb;
     [SerializeField] private BreakoutManager breakoutManager;
+    public AudioSource speaker;
+    public AudioClip hitAudio;
+    public AudioClip breakAudio;
 
     // Pachinko
     [SerializeField] private GameObject arrow;

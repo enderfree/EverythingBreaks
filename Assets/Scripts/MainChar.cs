@@ -16,6 +16,8 @@ public class MainChar : MonoBehaviour
 
     // regular 2d
     [SerializeField] private GameObject i;
+    [SerializeField] private Animator rightArmAnimator;
+    [SerializeField] private Animator leftArmAnimator;
 
     [Header("Stats")]
     public int damage;
@@ -205,11 +207,13 @@ public class MainChar : MonoBehaviour
 
     private void Attack(InputAction.CallbackContext context)
     {
+        leftArmAnimator.SetTrigger("ArmLSpin");
         rb.AddTorque(0.2f, ForceMode2D.Impulse);
     }
 
     private void Attack2(InputAction.CallbackContext context)
     {
+        rightArmAnimator.SetTrigger("ArmRSpin");
         rb.AddTorque(-0.2f, ForceMode2D.Impulse);
     }
 

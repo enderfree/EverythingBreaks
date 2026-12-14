@@ -21,6 +21,11 @@ public class Breakable : MonoBehaviour
         {
             explosionForce = GameObject.FindAnyObjectByType<ExplosionForce>();
         }
+
+        if (explodable == null)
+        {
+            explodable = GetComponent<Explodable>();
+        }
     }
 
     private void OnCollisionEnter2D(Collision2D collision)

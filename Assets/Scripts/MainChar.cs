@@ -216,7 +216,7 @@ public class MainChar : MonoBehaviour
     // misc
     private IEnumerator StartGameTimer()
     {
-        yield return new WaitForSeconds(60f);
+        yield return new WaitForSeconds(150f);
 
         UnityEngine.SceneManagement.SceneManager.LoadScene("Gameover");
     }

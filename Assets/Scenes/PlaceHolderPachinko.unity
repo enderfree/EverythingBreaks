@@ -6605,7 +6605,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 5
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -6707,8 +6707,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 5
+  value: 15
 --- !u!1 &100907045
 GameObject:
   m_ObjectHideFlags: 0
@@ -11226,7 +11226,7 @@ Rigidbody2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 144394317}
-  m_BodyType: 0
+  m_BodyType: 2
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
@@ -11286,8 +11286,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 5
+  value: 200
 --- !u!43 &144934466
 Mesh:
   m_ObjectHideFlags: 0
@@ -14770,7 +14770,7 @@ Rigidbody2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 177490163}
-  m_BodyType: 0
+  m_BodyType: 2
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
@@ -14844,8 +14844,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 150
+  value: 400
 --- !u!43 &177707718
 Mesh:
   m_ObjectHideFlags: 0
@@ -21549,7 +21549,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 10
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -21619,8 +21619,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 10
+  value: 100
 --- !u!43 &268953580
 Mesh:
   m_ObjectHideFlags: 0
@@ -23692,7 +23692,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 20
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -23762,8 +23762,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 10
+  value: 150
 --- !u!43 &291657364
 Mesh:
   m_ObjectHideFlags: 0
@@ -27739,7 +27739,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 40
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -27807,8 +27807,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 10
+  value: 2000
 --- !u!1 &357162722
 GameObject:
   m_ObjectHideFlags: 0
@@ -31261,7 +31261,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 10
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -31316,8 +31316,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 10
+  value: 50
 --- !u!1 &389790744
 GameObject:
   m_ObjectHideFlags: 0
@@ -47082,7 +47082,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 10
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -47151,8 +47151,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 10
+  value: 1000
 --- !u!1 &542494425
 GameObject:
   m_ObjectHideFlags: 0
@@ -50806,8 +50806,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 25
+  value: 3
 --- !u!1 &591177076
 GameObject:
   m_ObjectHideFlags: 0
@@ -56396,7 +56396,7 @@ Rigidbody2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 639480701}
-  m_BodyType: 0
+  m_BodyType: 2
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
@@ -56502,8 +56502,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 5
+  value: 200
 --- !u!43 &641949645
 Mesh:
   m_ObjectHideFlags: 0
@@ -68584,8 +68584,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 5
+  value: 50
 --- !u!43 &772733259
 Mesh:
   m_ObjectHideFlags: 0
@@ -69466,7 +69466,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 40
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -69556,8 +69556,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 20
+  value: 225
 --- !u!43 &779892875
 Mesh:
   m_ObjectHideFlags: 0
@@ -70562,7 +70562,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 200
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -70631,8 +70631,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 25
+  value: 800
 --- !u!1 &789633369
 GameObject:
   m_ObjectHideFlags: 0
@@ -71145,7 +71145,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 40
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -71214,8 +71214,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 15
+  value: 50
 --- !u!1 &794503814
 GameObject:
   m_ObjectHideFlags: 0
@@ -75242,7 +75242,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 40
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -75332,8 +75332,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 15
+  value: 300
 --- !u!1 &825243823
 GameObject:
   m_ObjectHideFlags: 0
@@ -95844,7 +95844,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 30
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -95912,8 +95912,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 15
+  value: 300
 --- !u!1 &1091026921
 GameObject:
   m_ObjectHideFlags: 0
@@ -99563,7 +99563,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 30
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -99619,8 +99619,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 10
+  value: 100
 --- !u!43 &1133493137
 Mesh:
   m_ObjectHideFlags: 0
@@ -102876,7 +102876,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 5
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -102977,8 +102977,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 5
+  value: 15
 --- !u!1 &1167993778
 GameObject:
   m_ObjectHideFlags: 0
@@ -119925,7 +119925,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 20
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -119995,8 +119995,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 15
+  value: 100
 --- !u!43 &1361949706
 Mesh:
   m_ObjectHideFlags: 0
@@ -122355,8 +122355,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 5
+  value: 30
 --- !u!60 &1385633356
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -134780,7 +134780,7 @@ Rigidbody2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1521737281}
-  m_BodyType: 0
+  m_BodyType: 2
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
@@ -134844,8 +134844,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 20
+  value: 200
 --- !u!43 &1521977742
 Mesh:
   m_ObjectHideFlags: 0
@@ -139975,8 +139975,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 10
+  value: 50
 --- !u!43 &1571676367
 Mesh:
   m_ObjectHideFlags: 0
@@ -144408,8 +144408,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 5
+  value: 200
 --- !u!1 &1617562816
 GameObject:
   m_ObjectHideFlags: 0
@@ -152972,7 +152972,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 40
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -153041,8 +153041,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 15
+  value: 1300
 --- !u!43 &1715334246
 Mesh:
   m_ObjectHideFlags: 0
@@ -161582,7 +161582,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 124
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -161651,8 +161651,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 5
+  value: 200
 --- !u!1 &1802790732
 GameObject:
   m_ObjectHideFlags: 0
@@ -161852,8 +161852,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 25
+  value: 500
 --- !u!60 &1802790739
 PolygonCollider2D:
   m_ObjectHideFlags: 0
@@ -172533,8 +172533,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 5
+  value: 15
 --- !u!1 &1922625373
 GameObject:
   m_ObjectHideFlags: 0
@@ -183761,7 +183761,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 20
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -183817,8 +183817,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 10
+  value: 100
 --- !u!1 &2053906832
 GameObject:
   m_ObjectHideFlags: 0
@@ -187523,7 +187523,7 @@ Rigidbody2D:
   m_Simulated: 1
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
-  m_Mass: 1
+  m_Mass: 30
   m_LinearDamping: 0
   m_AngularDamping: 0.05
   m_GravityScale: 0
@@ -187593,8 +187593,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Breakable
   explosionForce: {fileID: 54444459}
-  hp: 0
-  value: 0
+  hp: 15
+  value: 125
 --- !u!43 &2095555803
 Mesh:
   m_ObjectHideFlags: 0

@@ -6,6 +6,7 @@ public class Breakable : ExplodableAddon
     // Fields
     [Header("Refs")]
     [SerializeField] private ExplosionForce explosionForce;
+    [SerializeField] private Rigidbody2D rb;
 
     [Header("Stats")]
     [SerializeField] private int hp;
@@ -30,6 +31,11 @@ public class Breakable : ExplodableAddon
         {
             explodable = GetComponent<Explodable>();
         }
+
+        if (rb == null)
+        {
+            rb = GetComponent<Rigidbody2D>();
+        }
     }
 
     private void OnCollisionEnter2D(Collision2D collision)
@@ -48,7 +54,9 @@ public class Breakable : ExplodableAddon
     {
         foreach (GameObject fragment in fragments)
         {
-            fragment.GetComponent<Rigidbody2D>().gravityScale = 0f;
+            Rigidbody2D frb = fragment.GetComponent<Rigidbody2D>();
+            frb.gravityScale = 0f;
+            frb.sharedMaterial = rb.sharedMaterial;
         }
     }
 

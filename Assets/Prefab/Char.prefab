@@ -357,6 +357,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   rb: {fileID: 2800526392399540549}
   breakoutManager: {fileID: 0}
+  cinemachine: {fileID: 0}
+  breakoutTrackingTarget: {fileID: 0}
   speaker: {fileID: 6023788262424672042}
   hitAudio: {fileID: 8300000, guid: df11895ca6f67de46be978d1cb1c535c, type: 3}
   breakAudio: {fileID: 8300000, guid: 836cc622dd56fea4c9b9f4ec91914e18, type: 3}
@@ -1211,7 +1213,7 @@ CircleCollider2D:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 8
   m_LayerOverridePriority: 0
   m_ForceSendLayers:
     serializedVersion: 2

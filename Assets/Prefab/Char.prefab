@@ -360,8 +360,8 @@ MonoBehaviour:
   cinemachine: {fileID: 0}
   breakoutTrackingTarget: {fileID: 0}
   speaker: {fileID: 6023788262424672042}
-  hitAudio: {fileID: 8300000, guid: df11895ca6f67de46be978d1cb1c535c, type: 3}
-  breakAudio: {fileID: 8300000, guid: 836cc622dd56fea4c9b9f4ec91914e18, type: 3}
+  hitAudio: {fileID: 8300000, guid: 34c48d9bf8eb1b943a305d355b6db2c3, type: 3}
+  breakAudio: {fileID: 8300000, guid: 2f9ec71ba62700643a17fadebf83e2c8, type: 3}
   arrow: {fileID: 3608813454129988380}
   maskAnimator: {fileID: 5770206998858024758}
   i: {fileID: 1421568698849806400}

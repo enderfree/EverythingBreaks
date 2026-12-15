@@ -905,8 +905,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1478,8 +1478,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 30
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -4678,8 +4678,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 10
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -23408,8 +23408,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -29894,8 +29894,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -32067,8 +32067,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 40
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -54211,8 +54211,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 30
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -55631,8 +55631,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -59402,8 +59402,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 40
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -59799,8 +59799,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -76981,8 +76981,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 10
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -86234,8 +86234,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -88357,8 +88357,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -96263,8 +96263,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 40
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -109412,8 +109412,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -113171,8 +113171,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -122722,8 +122722,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 10
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -126549,8 +126549,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -126768,8 +126768,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -127154,8 +127154,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -129645,8 +129645,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 30
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -130019,8 +130019,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -140998,8 +140998,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -151761,8 +151761,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 40
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -168686,8 +168686,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 40
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -171397,8 +171397,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -190331,8 +190331,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -191445,8 +191445,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -193974,8 +193974,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -199263,8 +199263,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -206049,8 +206049,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -208296,8 +208296,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 30
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -224266,8 +224266,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -226053,8 +226053,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 30
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -226797,8 +226797,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 10
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -242615,8 +242615,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -246011,8 +246011,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -246623,8 +246623,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -270911,8 +270911,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -283317,8 +283317,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -283742,8 +283742,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -291549,8 +291549,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -293348,8 +293348,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -302623,8 +302623,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -303903,8 +303903,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -306049,8 +306049,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 30
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -325458,8 +325458,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -342679,8 +342679,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -363719,8 +363719,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -365890,8 +365890,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -373041,8 +373041,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 40
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -382425,8 +382425,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -384052,8 +384052,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 40
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -387088,8 +387088,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -387832,8 +387832,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -392722,8 +392722,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -396184,8 +396184,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -397664,8 +397664,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 40
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -408343,8 +408343,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -412800,8 +412800,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -421731,8 +421731,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 40
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -424905,8 +424905,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -428888,8 +428888,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -438293,8 +438293,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 40
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -448230,8 +448230,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -448472,8 +448472,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -449066,8 +449066,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 200
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -463630,8 +463630,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -467668,8 +467668,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -471162,8 +471162,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 40
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -473856,8 +473856,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -474075,8 +474075,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -489024,8 +489024,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 40
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -512703,8 +512703,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -517818,8 +517818,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -519489,8 +519489,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -526924,8 +526924,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -527321,8 +527321,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -530864,8 +530864,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 10
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -545475,8 +545475,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -547341,8 +547341,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -582420,8 +582420,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -601322,8 +601322,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -602962,8 +602962,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -611057,8 +611057,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -613271,8 +613271,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -613666,8 +613666,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -620574,8 +620574,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -620816,8 +620816,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -631304,8 +631304,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -639564,8 +639564,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 40
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -642704,8 +642704,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -644518,8 +644518,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 40
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -644961,8 +644961,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -653495,8 +653495,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -654417,8 +654417,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -659654,8 +659654,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -660051,8 +660051,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -673028,8 +673028,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -674530,8 +674530,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 30
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -676794,8 +676794,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -693188,8 +693188,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -696017,8 +696017,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -700147,8 +700147,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -702333,8 +702333,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -702908,8 +702908,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 30
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -754094,8 +754094,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 40
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -758112,8 +758112,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -768496,8 +768496,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -782038,8 +782038,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -782285,8 +782285,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 30
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -789449,8 +789449,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 30
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -791800,8 +791800,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -796934,8 +796934,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 30
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -804641,8 +804641,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -814908,8 +814908,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -821600,8 +821600,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -827562,8 +827562,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -828149,8 +828149,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 30
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -835587,8 +835587,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -837016,8 +837016,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -837795,8 +837795,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -838567,8 +838567,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -842302,8 +842302,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -849586,8 +849586,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -860009,8 +860009,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -862629,8 +862629,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 40
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -864929,8 +864929,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -885038,8 +885038,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 40
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -916034,8 +916034,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -917294,8 +917294,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -930737,8 +930737,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -933454,8 +933454,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -941428,8 +941428,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -945800,8 +945800,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -946366,8 +946366,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -957211,8 +957211,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -961659,8 +961659,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -966277,8 +966277,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -978543,8 +978543,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 10
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -987209,8 +987209,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 30
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -994103,8 +994103,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -998484,8 +998484,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1004770,8 +1004770,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 10
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1006432,8 +1006432,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 30
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1008258,8 +1008258,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 40
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1013750,8 +1013750,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1018498,8 +1018498,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1020806,8 +1020806,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1025704,8 +1025704,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 40
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1027846,8 +1027846,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 10
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1030913,8 +1030913,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 40
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1034493,8 +1034493,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1037520,8 +1037520,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 30
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1039997,8 +1039997,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1049806,8 +1049806,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 10
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1051623,8 +1051623,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 10
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1064098,8 +1064098,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1067735,8 +1067735,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1072105,8 +1072105,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1073209,8 +1073209,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1077521,8 +1077521,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 5
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1078009,8 +1078009,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 30
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1082477,8 +1082477,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 20
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1083052,8 +1083052,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1083475,8 +1083475,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 10
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1087173,8 +1087173,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:
@@ -1092642,8 +1092642,8 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 124
-  m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_LinearDamping: 10
+  m_AngularDamping: 10
   m_GravityScale: 0
   m_Material: {fileID: 6200000, guid: 64ddc4d488ebcee42840bbd2da1bf1c2, type: 2}
   m_IncludeLayers:

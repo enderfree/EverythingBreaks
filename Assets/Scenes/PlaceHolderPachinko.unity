@@ -328801,6 +328801,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Char
       objectReference: {fileID: 0}
+    - target: {fileID: 6023788262424672042, guid: 8dfe28e44fd218c41a232f08b325551c, type: 3}
+      propertyPath: m_Volume
+      value: 0.25
+      objectReference: {fileID: 0}
     - target: {fileID: 6726761110056063473, guid: 8dfe28e44fd218c41a232f08b325551c, type: 3}
       propertyPath: m_LocalPosition.x
       value: 60.04

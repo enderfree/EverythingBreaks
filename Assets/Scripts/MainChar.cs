@@ -198,6 +198,9 @@ public class MainChar : MonoBehaviour
             return;
         }
 
+        leftArmAnimator.SetTrigger("ArmLSpin");
+        rightArmAnimator.SetTrigger("ArmRSpin");
+
         attackHeld = false;
         maskAnimator.SetBool("Sliding", false);
         Grounded = false;

@@ -2,6 +2,7 @@ using System;
 using System.Collections;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using Unity.Cinemachine;
 
 public class MainChar : MonoBehaviour
 {
@@ -9,6 +10,8 @@ public class MainChar : MonoBehaviour
     [Header("Refs")]
     [SerializeField] private Rigidbody2D rb;
     [SerializeField] private BreakoutManager breakoutManager;
+    [SerializeField] private CinemachineCamera cinemachine;
+    [SerializeField] private Transform breakoutTrackingTarget;
     public AudioSource speaker;
     public AudioClip hitAudio;
     public AudioClip breakAudio;
@@ -51,6 +54,13 @@ public class MainChar : MonoBehaviour
     {
         inputActions = new InputSystem_Actions();
         GameoverManager.score = 0;
+
+        if (gamemode == Gamemodes.breakout)
+        {
+            cinemachine.Target.TrackingTarget = breakoutTrackingTarget;
+            cinemachine.Target.LookAtTarget = breakoutTrackingTarget;
+        }
+
         transform.position = spawnPosition;
 
         if (debugMode)

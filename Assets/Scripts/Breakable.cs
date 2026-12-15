@@ -80,7 +80,7 @@ public class Breakable : ExplodableAddon
         set
         {
             hp = value;
-            speaker.PlayOneShot(hitAudio, 4f);
+            speaker.PlayOneShot(hitAudio, 2f);
 
             if (hp <= 0)
             {
